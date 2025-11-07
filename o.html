@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop Now Button Effect</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .fr {
+    background: linear-gradient(90deg, #ff6a00, #ee0979);
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+
+  .fr:hover {
+    transform: scale(1.1);
+    background: linear-gradient(90deg, #ee0979, #ff6a00);
+  }
+
+  
+  .popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    animation: fadeIn 0.4s ease;
+  }
+
+  .popup h2 {
+    margin-bottom: 10px;
+    color: #ff6a00;
+  }
+
+  .popup button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff6a00;
+    color: #fff;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translate(-50%, -60%);}
+    to {opacity: 1; transform: translate(-50%, -50%);}
+  }
+</style>
+</head>
+<body>
+
+<button class="fr" onclick="showPopup()">Shop Now</button>
+
+<div class="popup" id="popupBox">
+  <h2>🎉 Special Offer!</h2>
+  <p>Thank you for shopping with us ❤️<br>Click below to continue to our store!</p>
+  <button onclick="window.location.href='s.html'">Go to Store</button>
+</div>
+
+<script>
+  function showPopup() {
+    document.getElementById("popupBox").style.display = "block";
+  }
+</script>
+
+</body>
+</html>

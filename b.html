@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn More Section</title>
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background: #f8f9fa;
+    padding: 30px;
+  }
+
+  .learn-section {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 800px;
+    margin: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  }
+
+  .learn-section h2 {
+    color: #222;
+    margin-bottom: 10px;
+  }
+
+  .learn-section p {
+    color: #555;
+    line-height: 1.6;
+  }
+
+  .learn-more-text {
+    display: none;
+    margin-top: 10px;
+  }
+
+  .btn {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    margin-top: 12px;
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  .btn:hover {
+    background-color: #0056b3;
+  }
+</style>
+</head>
+<body>
+
+<section class="learn-section">
+  <h2>Our Story — Crafted with Care</h2>
+  <p>
+    We select premium materials in small batches and ensure every product is quality checked before delivery.
+    Sustainable sourcing and fair pricing are our core values.
+  </p>
+
+  <div class="learn-more-text" id="extraText">
+    <p>
+      From design to delivery, our team ensures quality and ethics in every step.
+      Each season, we experiment with new fabrics and eco-friendly packaging, so you can look great while caring for the planet.
+    </p>
+  </div>
+
+  <button class="btn" id="toggleBtn">Learn More</button>
+</section>
+
+<script>
+  const btn = document.getElementById("toggleBtn");
+  const text = document.getElementById("extraText");
+
+  btn.addEventListener("click", () => {
+    if (text.style.display === "none" || text.style.display === "") {
+      text.style.display = "block";
+      btn.textContent = "Show Less";
+    } else {
+      text.style.display = "none";
+      btn.textContent = "Learn More";
+    }
+  });
+</script>
+
+</body>
+</html>
