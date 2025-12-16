@@ -395,7 +395,7 @@ color: #10ffd3;
     background-color: #072112;
     color: #f0f0f0;
 }
-*/
+
 #banner3 {
     display: flex;
     justify-content: space-between;
@@ -1021,12 +1021,7 @@ footer .copyright {
     font-family: 'Roboto', sans-serif;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    min-height: 100vh;
-    background-color: #f8f8f8;
-}
+
 header {
     display: flex;
     justify-content: space-between;
@@ -1112,14 +1107,14 @@ nav ul li a.active {
 }
 
 
-.hero {
+/* .hero {
     margin-top: 100px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     background: linear-gradient(90deg, #fafafa, #f2dede);
     padding: 40px 60px;
-}
+} */
 
 .hero-text {
     max-width: 500px;
@@ -1149,7 +1144,7 @@ nav ul li a.active {
     font-size: 16px;
     border: none;
     background: #27ae60;
-    color: #fff;
+    color: #bfb5b5;
     cursor: pointer;
     border-radius: 5px;
     transition: 0.3s;
@@ -1159,18 +1154,6 @@ nav ul li a.active {
     background: #219150;
 }
 
-.hero img {
-    width: 450px;
-    height: 300px;
-    border-radius: 250px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.hero img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-}
 
 
 #product1 {
@@ -1187,7 +1170,7 @@ nav ul li a.active {
 
 .pro {
     width: 200px;
-    background: #fff;
+    background: #ffffff;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     margin: 15px;
@@ -1263,63 +1246,14 @@ nav ul li a.active {
         width: 100%;
         height: 30vh;
         padding: 10px;
-        align-items: center; /* center text on small screens */
+        align-items: center; 
         text-align: center;
     }
 }
 
 
 
-#newsletter {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    padding: 40px 20px;
-    background: #030334;
-    color: #fff;
-}
-
-#newsletter .form {
-    display: flex;
-    width: 40%;
-    min-width: 250px;
-}
-
-#newsletter input {
-    padding: 10px;
-    flex: 1;
-    border-radius: 5px 0 0 5px;
-    border: 1px solid #ccc;
-    outline: none;
-}
-
-#newsletter button {
-    padding: 10px 20px;
-    border-radius: 0 5px 5px 0;
-    border: none;
-    background: #27ae60;
-    color: #fff;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-#newsletter button:hover {
-    background: #219150;
-}
-
-.modal {
-    display: none;
-    position: fixed;
-    z-index: 999;
-    left: 0; top: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.6);
-    justify-content: center;
-    align-items: center;
-}
-
-.modal-content {
+ .modal-content {
     background: #fff;
     margin: 5% auto;
     padding: 20px;
@@ -1332,52 +1266,272 @@ nav ul li a.active {
 .modal-content img {
     width: 70%;
     border-radius: 10px;
+} 
+
+
+
+
+.hero {
+  width: 100%;
+  height: 450px;      
+  background-image: url('kuch bhi.png');
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
 }
 
-footer {
+.he{
+    background-color: #edecec;
+}
+
+body{
+  background-color: rgb(235, 235, 235);
+}
+
+nav ul {
+    list-style: none;
     display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    padding: 20px;
-    background: #222;
-    color: #fff;
 }
 
-footer .col {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 20px;
-}
-
-footer a {
-    color: #fff;
+nav ul li a {
+    color: rgb(16, 5, 5);
     text-decoration: none;
+    padding: 8px 15px;
+    display: block;
+    transition: background 0.3s;
 }
 
-footer a:hover {
-    color: #27ae60;
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #555;
+    border-radius: 4px;
 }
 
- @media (max-width: 1024px) {
-    #product1 .pro { width: 50%; }
-    #banner3 .banner-box, #banner3 .banner-box2, #banner3 .banner-box5 { width: 48%; }
-} 
+/* Hide the toggle button by default (show only on mobile) */
+.toggle-btn {
+    background: none;
+    border: none;
+    color: rgb(5, 4, 4);
+    font-size: 24px;
+    cursor: pointer;
+    display: none; /* Hidden on desktop */
+}
 
+/* --- Sidebar Styles --- */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0; /* Position the sidebar off-screen to the right */
+    width: 250px;
+    height: 100%;
+    background-color: #222;
+    z-index: 2000; /* Higher than the header */
+    padding-top: 50px;
+    transition: transform 0.3s ease-in-out;
+    transform: translateX(100%); /* Initially hide it fully */
+}
+
+/* Class added by JavaScript to show the sidebar */
+.sidebar.open {
+    transform: translateX(0);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li a {
+    color: rgb(246, 246, 246);
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    border-bottom: 1px solid #333;
+    transition: background 0.2s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #444;
+}
+
+/* Close button style */
+#closeBtn {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+/* --- Media Query for Mobile/Tablet --- */
+/* Hide the desktop nav and show the toggle button on smaller screens */
 @media (max-width: 768px) {
-    nav ul { display: none; }
-    .toggle-btn { display: block; }
-    .hero { flex-direction: column; text-align: center; padding: 20px; }
-    .hero img { width: 80%; max-width: 300px; margin-top: 20px; }
-    #product1 .pro { width: 48%; }
-    #newsletter .form { width: 80%; }
+    header nav {
+        display: none; /* Hide main nav links */
+    }
+
+    .toggle-btn {
+        display: block; /* Show the menu icon */
+    }
 }
 
-@media (max-width: 480px) {
-    #product1 .pro { width: 100%; }
-    .hero-text h1 { font-size: 28px;margin-left: 80px; }
-    .hero-text h4, .hero-text p,.fr { font-size: 14px; margin-left: 80px; }
-    #banner3 .banner-box, #banner3 .banner-box2, #banner3 .banner-box5 { width: 100%; }
-    #newsletter { flex-direction: column; }
-    #newsletter .form { width: 100%; margin-top: 15px; }
-    footer { flex-direction: column; text-align: center; }
-} 
+main {
+    padding: 20px;
+}
+.search-wrapper {
+    position: relative;
+    z-index: 10;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+}
+
+.search-icon, .search-submit {
+    background: none;
+    border: none;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    cursor: pointer;
+    padding: 10px;
+    transition: color 0.2s;
+}
+
+.search-icon:hover, .search-submit:hover {
+    color: #4CAF50; /* Green highlight on hover */
+}
+
+/* Hide the close button by default */
+#mobileSearchClose {
+    display: none;
+    position: absolute;
+    right: 5px;
+    top: 0;
+    font-size: 20px;
+    padding: 0;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Input Field Wrapper --- */
+.search-field-wrapper {
+    display: flex; /* Display the input and submit button side-by-side */
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+    height: 40px;
+    border: 1px solid #f7f7f7;
+    transition: all 0.3s ease;
+  
+}
+
+#searchInput {
+    border: none;
+    padding: 0 15px;
+    outline: none;
+    flex-grow: 1;
+    width: 250px; 
+    font-size: 16px;
+    background-color: rgb(246, 246, 246);
+    
+}
+
+.search-submit {
+    background-color: #4CAF50;
+    color: white;
+    padding: 0 15px;
+    height: 100%;
+    border-radius: 0 25px 25px 0;
+
+}
+
+.search-submit:hover {
+    background-color: #45a049;
+    color: white;
+}
+
+/* --- Suggestions List --- */
+.search-suggestions {
+    position: absolute;
+    top: 45px; /* Below the input field */
+    left: 0;
+    right: 0;
+    list-style: none;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-height: 200px;
+    overflow-y: auto;
+    display: none; /* Hidden by default, shown by JS */
+}
+
+.search-suggestions.active {
+    display: block;
+}
+
+.search-suggestions li {
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.search-suggestions li:hover {
+    background-color: #f0f0f0;
+}
+
+/* --- Media Query for Mobile/Tablet --- */
+/* Collapse the search bar into just an icon on small screens */
+@media (max-width: 768px) {
+    /* Always show the mobile toggle icon */
+    #mobileSearchToggle {
+        display: block;
+    }
+    
+    /* Hide the search input field wrapper by default on mobile */
+    .search-field-wrapper {
+        display: none;
+        position: fixed; /* Overlay the entire screen */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 60px;
+        border-radius: 0;
+        z-index: 1000;
+        padding: 10px;
+        background-color: #333; /* Dark background when open */
+    }
+
+    /* Styles for when the search field is visible on mobile */
+    .search-field-wrapper.mobile-open {
+        display: flex;
+    }
+
+    .search-field-wrapper.mobile-open #searchInput {
+        width: auto;
+        border-radius: 25px 0 0 25px;
+    }
+
+    .search-field-wrapper.mobile-open .search-submit {
+        border-radius: 0;
+    }
+    
+    /* Show the close button when mobile search is open */
+    .search-field-wrapper.mobile-open #mobileSearchClose {
+        display: flex;
+        color: white;
+    }
+
+    /* Hide the primary search icon when the field is open */
+    .search-field-wrapper.mobile-open + #mobileSearchToggle {
+        display: none;
+    }
+
+    /* Adjust suggestions to fit full screen width */
+    .search-field-wrapper.mobile-open .search-suggestions {
+        top: 60px;
+    }
+}

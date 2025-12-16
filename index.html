@@ -1,53 +1,626 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login Page</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="y.css">
+     
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+     
+     <title>Document</title>
+   
 </head>
-<body>
 
-  <div class="login-container">
-    <div class="login-box">
-      <h2>Login</h2>
-      <form id="loginForm" action="pages/index.html" method="POST">
-        <div class="input-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" placeholder="Enter your email" required>
-        </div>
-        <div class="input-group">
-          <label for="password">Password</label>
-          <input type="password" id="password" placeholder="Enter your password" required>
-        </div>
-        <!-- anchor <a> hata diya -->
-        <button type="button" id="loginBtn" class="btn" disabled 
-  onclick="window.location.href='s.html'">
-  Log in
-</button>
 
-        
-        <p class="signup-text">Don’t have an account? <a href="#">Sign Up</a></p>
-      </form>
+<body id="body">
+
+
+<header class="he">
+
+    <div class="logo"><img id="yu" src="https://www.technia.com/wp-content/uploads/2025/01/cava-logo.png" alt=""></div>
+
+
+
+
+<nav>
+            <ul>
+                <li><a href="#body" class="active">home</a></li>
+                <li><a href="#shop">shop</a></li>
+                <li><a href="#sm-banner">Blog</a></li>
+                <li><a href="i.html">About</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </nav>
+        <button class="toggle-btn" id="openBtn">☰</button>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+        <i class='bx bx-chevron-left' id="closeBtn"></i>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
     </div>
+   
+  </header>
+
+  
+
+
+
+
+
+
+  <div id="shop">
+  <section  class="hero">
+    <div class="hero-text">
+      <h4>Trade-in-offer</h4>
+      <h1>super value deals <br> on all product</h1>
+      <p>save more with coupons & up to 70% offer</p>
+      <a href="o.html">
+  <button class="fr" onclick="alert('Thank you for shopping with us!')">Shop Now</button>
+
+</a>
+
+    </div>
+  
+  </section>
+
+</div>
+    
+    <section id="product1" class="section-p1">
+        <h2>Featured Products</h2>
+        <p>summer  collection new modern design</p>
+        <div class="pro-container">
+           
+           
+<div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes S, M, L, XL.',
+    '$78',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/jean/0/7/i/34-33-baggy-bkc-41-linaria-original-imah5f42abawp4fd.jpeg?q=70',
+    'adidass'
+)">
+  <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/0/7/i/34-33-baggy-bkc-41-linaria-original-imah5f42abawp4fd.jpeg?q=70" alt="Black Jeans">
+
+  <div class="des">
+    <span>adidass</span>
+    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+
+    <div class="star">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+    </div>
+
+    <h4>$78</h4>
   </div>
 
-  <script>
-    const email = document.getElementById('email');
-    const password = document.getElementById('password');
-    const loginBtn = document.getElementById('loginBtn');
+  <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+</div>
 
-    function checkInputs() {
-      if (email.value.trim() !== "" && password.value.trim() !== "") {
-        loginBtn.disabled = false;
-      } else {
-        loginBtn.disabled = true;
-      }
-    }
+<div id="productModal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img id="modalImg" src="">
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+    <p id="modalPrice"></p>
+    <p id="modalBrand"></p>
 
-    email.addEventListener('input', checkInputs);
-    password.addEventListener('input', checkInputs);
-  </script>
+    <div class="options">
+      <strong>Size:</strong>
+      <select>
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+      </select>
+    </div>
 
+    <div class="options">
+      <strong>Color:</strong>
+      <button class="btn" style="background:black;">Black</button>
+      <button class="btn" style="background:blue;">Blue</button>
+    </div>
+
+    <button class="btn">Add to Cart 🛒</button>
+    <button class="btn" style="background:green;">Buy Now ⚡</button>
+  </div>
+</div>
+
+             <div class="pro"  onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes S, M, L, XL.',
+    '$78',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/track-pant/t/t/e/m-trouser-004-kajaru-original-imah7m7yny2gum54.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/track-pant/t/t/e/m-trouser-004-kajaru-original-imah7m7yny2gum54.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+            
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$78',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/jean/x/9/j/34-dl-men-baggy-013-denim-look-original-imah2ttjgagtdbgy.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/x/9/j/34-dl-men-baggy-013-denim-look-original-imah2ttjgagtdbgy.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/track-pant/s/k/l/xl-ic-pt220s050-indiclub-original-imah3hmfhctsjhjm.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/track-pant/s/k/l/xl-ic-pt220s050-indiclub-original-imah3hmfhctsjhjm.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/track-pant/s/k/l/xl-ic-pt220s050-indiclub-original-imah3hmfhctsjhjm.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/trouser/l/q/e/32-mendoublenew-tenit-original-imahywpn8zdkwcht.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/jean/s/r/l/28-jean-slim-003-noah-original-imah52sybrszhgyu.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/s/r/l/28-jean-slim-003-noah-original-imah52sybrszhgyu.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+            <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/jean/g/w/6/-original-imahfwvttnxuzyjz.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/g/w/6/-original-imahfwvttnxuzyjz.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+            <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/jean/d/x/h/38-wtjn2261w-wrogn-original-imahc58ngehuhnmb.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/d/x/h/38-wtjn2261w-wrogn-original-imahc58ngehuhnmb.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+        </div>
+
+    </section>
+    <section id="banner" class="section-m1">
+        <h4>Repair service</h4>
+        <h2>up to <span>70%-off</span> all t-shirts & Accessories</h2>
+        <a href="e.html">
+        <button class="normal">Explore more</button>
+</a>
+    </section>
+    <section id="product1" class="section-p1">
+        <h2>New Arrivals</h2>
+        <p>summer  collection new modern design</p>
+        <div class="pro-container">
+           
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/3/f/i/m-je9355-adidas-original-imahdfsygn6tunkg.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/3/f/i/m-je9355-adidas-original-imahdfsygn6tunkg.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/8/z/l/l-oversizetsrt-116-kajaru-original-imahdgeahhbzeeey.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/8/z/l/l-oversizetsrt-116-kajaru-original-imahdgeahhbzeeey.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/v/g/v/3xl-or10-technosport-original-imagpfk37ppqjqgh.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/v/g/v/3xl-or10-technosport-original-imagpfk37ppqjqgh.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/n/v/c/m-1087-3bros-original-imah95bd8g4hjncb.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/n/v/c/m-1087-3bros-original-imah95bd8g4hjncb.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/u/l/0/m-ts85-vebnor-original-imahdbd2fgcswjwx.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/u/l/0/m-ts85-vebnor-original-imahdbd2fgcswjwx.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+             <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/jean/c/4/w/28-mxn-baggy-103-meixn-original-imahe6qhfcwyuzaw.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/c/4/w/28-mxn-baggy-103-meixn-original-imahe6qhfcwyuzaw.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+            <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/track-pant/s/k/l/xl-ic-pt220s050-indiclub-original-imah3hmfhctsjhjm.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/q/x/m/s-t285hs-as7whdnmt-eyebogler-original-imahc6j2bakey4mn.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+            <div class="pro" onclick="openModal(
+    'Men Loose Fit Mid Rise Black Jeans',
+    'Comfortable cotton blend material. Perfect for casual wear. Available in sizes M, L, XL.',
+    '$70',
+    'https://rukminim2.flixcart.com/image/612/612/xif0q/track-pant/s/k/l/xl-ic-pt220s050-indiclub-original-imah3hmfhctsjhjm.jpeg?q=70',
+    'adidass'
+)">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/d/x/h/38-wtjn2261w-wrogn-original-imahc58ngehuhnmb.jpeg?q=70">
+                <div class="des">
+                    <span>adidass</span>
+                    <h5>Men Loose Fit Mid Rise Black Jeans</h5>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+        </div>
+
+    </section>
+    <section id="feature" class="section-p1">
+        <div class="fe-box"  onclick="openPopup('Free Shopping', 'Get free shipping on all orders!')">
+            <img src="data:image/jpeg;base64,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" height="120">
+            <h6>free shopping</h6>
+        </div>
+        <div class="fe-box"  onclick="openPopup('Online Order', 'Place your order online easily!')">
+            <img class="online" src="https://cdn-icons-png.freepik.com/256/13089/13089151.png" height="120">
+            <h6>online order</h6>
+        </div>
+        <div class="fe-box" onclick="openPopup('Save Money', 'Save more with special discounts!')">
+            <img src="https://t4.ftcdn.net/jpg/04/89/99/59/360_F_489995941_TIGxvl0lxnsi1GOcboT7ArhW3jaCZD28.jpg" height="120">
+            <h6>save money</h6>
+        </div>
+        <div class="fe-box"  onclick="openPopup('Save Money','Save more with special discounts!')">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/026/159/566/small/promotion-grunge-rubber-stamp-illustration-with-long-shadow-business-concept-promotion-stamp-pictogram-vector.jpg" height="120">
+            <h6>pramotion</h6>
+        </div>
+        <!-- yash -->
+         <!-- shukla -->
+        <div class="fe-box"  onclick="openPopup('Happy Sell','Enjoy our festival sale with huge discounts!')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo5TvwXY2WVjpwszlzuKYsPgUDpEgNlMj-ZA&s" height="120">
+            <h6>Happy sell</h6>
+        </div>
+        <div class="fe-box" onclick="openPopup('Support','We are here 24/7 for your help!')">
+            <img src="https://metntest.com/assets/img/support.png" height="120">
+            <h6>support</h6>
+        </div>
+        
+    </section>
+    <div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup()">&times;</span>
+    <h3 id="popup-title"></h3>
+    <p id="popup-desc"></p>
+  </div>
+</div>
+    <section id="sm-banner" class="section-p1">
+        <div class="banner-box">
+            <h4>crazy deals</h4>
+            <h2>buy 1 get 1 freee</h2>
+            <span>
+               the best classic dress is on sale 
+            </span>
+            <a href="b.html">
+            <button class="white">Learn More</button>
+        </a>
+        </div>
+        <div class="banner-boxe">
+            <h4>spring/summer</h4>
+            <h2>upcomming season</h2>
+            <span>
+               the best classic dress is on sale 
+            </span>
+            <a href="2.html">
+            <button class="white">collection</button>
+            </a>
+
+        </div>
+    </section>
+    <section id="banner3">
+        <div class="banner-box">
+           
+            <h2>SEATIONAL SALE</h2>
+            <h3>winter collection -50% off</h3>
+        </div>
+        <div class="banner-box2">
+           
+            <h2>FOOTWEAR COLLECTION</h2>
+            <h3>spiring/summer 2025</h3>
+        </div>
+        <div class="banner-box5">
+           
+            <h2>T-SHIRT</h2>
+            <h3>winter collection -50% off</h3>
+        </div>
+    </section>
+    <!-- <section id="newsletter" class="section-p1 section-m1">
+<div class="newstext">
+<h4>Sign up for newsletter</h4>
+<p>Get E-mail updates about our latest shop and <span>special offers.</span></p>
+</div>
+<div class="form">
+    <input type="text" placeholder="your E-mail Adderess">
+    <button class="normal">Sign up</button>
+</div>
+
+    </section> -->
+    <footer class="section-p1">
+        <div class="col" id="contact">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> 562 wellington road, street 32, san Franciso</p>
+           
+            <p><strong>Phone:</strong>+0122222 365/(+91)0123456789</p>
+            <p><strong>Hours:</strong>10:00-18:00,mon-sat</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    
+                                        <i class="fab fa-facebook-f"></i>
+                                        <i class="fab fa-twitter"></i>
+                                        <i class="fab fa-instagram"></i>
+                                        <i class="fab fa-pinterest-p"></i>                         <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery informetion</a>
+            <a href="#">privacy policy</a>
+            <a href="#">terms & conitions</a>
+            <a href="#">Contact us</a>
+        </div>
+        <div class="col">
+            <h4>my Account</h4>
+            <a href="#">sign In</a>
+            <a href="#">View cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track my order</a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col install">
+       <h4>Install App</h4>
+       <p>From App Store or Google Pay</p>
+       <div class="row">
+        <img src="https://img.favpng.com/6/16/23/app-store-google-play-png-favpng-Sjx7Xm56DgkzSv8P7dmJ2SdK3.jpg" alt="" height="40px">
+        <img src="https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2024/10/google-play.jpg" height="40px"> 
+
+       </div>
+       <p>Secured Payment Gateways</p>
+       <img src="data:image/png;base64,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" alt="" height="40px">
+        </div>
+        <div class="copyright">
+            <p>@ 2025, Tech2 etc - HTML css Ecommerce Template</p>
+        </div>
+    </footer>
+    <script src="c.js"></script>
 </body>
 </html>
